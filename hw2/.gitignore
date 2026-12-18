@@ -1,0 +1,11 @@
+*.tar
+*.tar.gz
+*.gz
+data/
+zen_dataset/
+.cache/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.joblib
+*.pkl
